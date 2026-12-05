@@ -1,0 +1,7 @@
+THE PERFUME - application installable (PWA)
+
+1. Mettez ce dossier en ligne en HTTPS (par exemple glissez-le sur app.netlify.com/drop, avec un compte gratuit).
+2. Ouvrez l'adresse obtenue sur le telephone.
+   - iPhone : Safari > bouton Partager > Sur l'ecran d'accueil.
+   - Android : Chrome > menu (3 points) > Installer l'application.
+L'installation ne fonctionne pas depuis un fichier ouvert en local : il faut l'adresse HTTPS.
